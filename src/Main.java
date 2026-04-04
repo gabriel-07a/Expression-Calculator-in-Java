@@ -6,6 +6,7 @@ public class Main {
     Scanner input = new Scanner(System.in);
     String expressao = input.nextLine();
     Priorizador p1 = new Priorizador();
+    Resolvedor res = new Resolvedor();
     String[] expressoes;
   
     if(p1.contemParenteses(expressao)){
@@ -21,6 +22,8 @@ public class Main {
     for(String exp : expressoes){
       System.out.println("Expressao: " + exp);
     }
+
+    res.Calculadora(expressoes);
 
 
 

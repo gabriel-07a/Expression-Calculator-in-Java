@@ -29,7 +29,7 @@ public class Priorizador {
         if(quantParentesesA != quantParentesesF){
             throw new IllegalArgumentException("Entrada de parênteses errada!");
         }
-        
+
         this.quantParenteses =  quantParentesesTotal;
     }
     
@@ -71,6 +71,7 @@ public class Priorizador {
                 input.replace(arrayExpressoes[(quantParenteses/2)-1], "R");
 
         for(String exp : arrayExpressoesFormatada){
+
             if(exp != null && (!exp.equals("(R)"))){
                 quantExpressoesValidas++;
             }
@@ -78,7 +79,8 @@ public class Priorizador {
 
         String[] arrayRetornado = new String[quantExpressoesValidas];
         for(int i=0; i<quantExpressoesValidas; i++){
-            arrayRetornado[i] = arrayExpressoesFormatada[i];
+            arrayRetornado[i] = arrayExpressoesFormatada[i].replaceAll(",", ".").replaceAll(" ", "");
+            //troca todas as virgulas por ponto
         }
     
         return arrayRetornado;
