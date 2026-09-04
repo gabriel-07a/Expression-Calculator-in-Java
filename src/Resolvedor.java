@@ -12,6 +12,7 @@ public class Resolvedor {
     public void Calculadora(String input){
         Double resultadoAnterior = 0.0;
         input = input.replaceAll(" ", "");
+        input = input.replace("-(", "-1*(");
 
         for(int i=0; i<input.length(); i++){
             boolean ehNegativo = false;
